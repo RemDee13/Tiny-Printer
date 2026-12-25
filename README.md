@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/languages-6-FF8A5B" alt="6 languages">
   <img src="https://img.shields.io/badge/tests-30%20passing-34C759" alt="30 tests passing">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8E8E93" alt="MIT license"></a>
+  <a href="https://buymeacoffee.com/remdee13"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
 
 <p align="center">
@@ -160,6 +161,12 @@ To remove the system printer: **Settings → General → “Remove”** (or `lpa
 ## Acknowledgements
 
 The printer protocols were worked out by the people behind [NaitLee/Cat-Printer](https://github.com/NaitLee/Cat-Printer), [rbaron/catprinter](https://github.com/rbaron/catprinter), [Dejniel/TiMini-Print](https://github.com/Dejniel/TiMini-Print), [jeremy46231/MXW01-catprinter](https://github.com/jeremy46231/MXW01-catprinter), [MaikelChan/CatPrinterBLE](https://github.com/MaikelChan/CatPrinterBLE), [velikodniy/meowprint](https://github.com/velikodniy/meowprint), [vivier/phomemo-tools](https://github.com/vivier/phomemo-tools) and WerWolv’s write-up. Tiny Printer is an independent Swift implementation of what they documented.
+
+## Support
+
+If Tiny Printer is useful to you, you can buy me a coffee.
+
+<a href="https://buymeacoffee.com/remdee13"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="36" alt="Buy me a coffee"></a>
 
 ## License
 
