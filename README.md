@@ -1,6 +1,10 @@
 <p align="center">
-  <img src="assets/readme/hero.svg" width="100%" alt="Tiny Printer: stickers, cards and QR codes on a tiny Bluetooth thermal printer, right from your Mac, like any other printer">
+  <img src="assets/readme/cover.webp" width="100%" alt="Tiny Printer: stickers, cards and QR codes on a tiny printer, from your Mac. The name is printed on a long strip of tape, below it are a torn-off note, a cat sticker, a thank-you card, a QR code and a birthday card">
 </p>
+
+<p align="center"><a href="#install"><img src="assets/readme/install.png" width="50%" alt="Install on your Mac: macOS 14 or newer, from source"></a><a href="https://buymeacoffee.com/remdee13"><img src="assets/readme/coffee.png" width="50%" alt="Buy me a coffee"></a></p>
+
+<h1 align="center">Tiny Printer</h1>
 
 <p align="center">
   <b>English</b> · <a href="README.ru.md">Русский</a>
@@ -15,8 +19,9 @@
   <img src="https://img.shields.io/badge/languages-6-FF8A5B" alt="6 languages">
   <img src="https://img.shields.io/badge/tests-30%20passing-34C759" alt="30 tests passing">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8E8E93" alt="MIT license"></a>
-  <a href="https://buymeacoffee.com/remdee13"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
+
+<p align="center"><b>A cheap Bluetooth thermal printer becomes a regular Mac printer.</b></p>
 
 <p align="center">
   <a href="#features">Features</a> ·
@@ -46,16 +51,16 @@ Cheap 57 mm Bluetooth LE thermal printers (HOMIN, the “cat printers” and the
   <img src="assets/readme/modes.svg" width="100%" alt="Four modes: Cards ⌘1, Labels ⌘2, QR Codes ⌘3, Photo ⌘4">
 </p>
 
-- 🎁 **Cards**: notes, little greeting cards and stickers. 9 templates with live previews (taped note, to-do list, birthday, thanks, love, New Year, coupon, stickers), 13 frames, decorations, calligraphy fonts, a cut-out outline for stickers, several copies in a row.
-- ✨ **AI pictures**: describe a picture in words (“a kitten asleep on a book”) or redraw your photo as a sticker. Drawn by OpenAI (GPT Image) or Google (Gemini / Imagen) with your own API key, in styles that suit thermal paper: outline, woodcut, silhouette, pixel art… Every picture shows its estimated cost, and Settings keep a running total.
-- 🏷️ **Labels**: stickers in any font, including long labels that run along the tape for folder spines and cables.
-- 🔳 **QR codes**: a link, text or Wi‑Fi network, with a caption on top or to the side.
-- 🖼️ **Photos**: black-and-white with dithering (Atkinson, Floyd–Steinberg, Bayer), brightness, contrast, gamma and sharpness.
-- 🖨️ **“Tiny Printer” system printer**: shows up in ⌘P of Safari, Preview, Pages and any other app. Paper sizes 57×20…150 mm plus custom.
-- 📋 **Print the clipboard** (⇧⌘P or the menu bar): a link becomes a QR code, text becomes a label, an image becomes a photo.
-- 🌍 **Six languages**: English, Русский, Deutsch, Español, Français and 简体中文. The app follows the macOS language, or pick one in **Settings → General → Language**.
-- 🌗 **Light and dark mode**: follows the system or set it by hand in **View → Appearance**.
-- 🧪 **No printer needed**: jobs can be saved as PNG files, handy for checking layouts without hardware.
+- **Cards**: notes, little greeting cards and stickers. 9 templates with live previews (taped note, to-do list, birthday, thanks, love, New Year, coupon, stickers), 13 frames, decorations, calligraphy fonts, a cut-out outline for stickers, several copies in a row.
+- **AI pictures**: describe a picture in words (“a kitten asleep on a book”) or redraw your photo as a sticker. Drawn by OpenAI (GPT Image) or Google (Gemini / Imagen) with your own API key, in styles that suit thermal paper: outline, woodcut, silhouette, pixel art… Every picture shows its estimated cost, and Settings keep a running total.
+- **Labels**: stickers in any font, including long labels that run along the tape for folder spines and cables.
+- **QR codes**: a link, text or Wi‑Fi network, with a caption on top or to the side.
+- **Photos**: black-and-white with dithering (Atkinson, Floyd–Steinberg, Bayer), brightness, contrast, gamma and sharpness.
+- **“Tiny Printer” system printer**: shows up in ⌘P of Safari, Preview, Pages and any other app. Paper sizes 57×20…150 mm plus custom.
+- **Print the clipboard** (⇧⌘P or the menu bar): a link becomes a QR code, text becomes a label, an image becomes a photo.
+- **Six languages**: English, Русский, Deutsch, Español, Français and 简体中文. The app follows the macOS language, or pick one in **Settings → General → Language**.
+- **Light and dark mode**: follows the system or set it by hand in **View → Appearance**.
+- **No printer needed**: jobs can be saved as PNG files, handy for checking layouts without hardware.
 
 ### The window
 
@@ -166,7 +171,7 @@ The printer protocols were worked out by the people behind [NaitLee/Cat-Printer]
 
 If Tiny Printer is useful to you, you can buy me a coffee.
 
-<a href="https://buymeacoffee.com/remdee13"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="36" alt="Buy me a coffee"></a>
+<p align="center"><a href="#install"><img src="assets/readme/install.png" width="50%" alt="Install on your Mac: macOS 14 or newer, from source"></a><a href="https://buymeacoffee.com/remdee13"><img src="assets/readme/coffee.png" width="50%" alt="Buy me a coffee"></a></p>
 
 ## License
 
